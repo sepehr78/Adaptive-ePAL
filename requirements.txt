@@ -1,0 +1,4 @@
+tensorflow
+gpflow
+numpy
+numba
